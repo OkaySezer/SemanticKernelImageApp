@@ -1,0 +1,6 @@
+@SemanticKernelImageApp_HostAddress = http://localhost:5199
+
+GET {{SemanticKernelImageApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
